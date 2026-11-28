@@ -57,6 +57,7 @@ export function TaskListSection({
 
   const completedTasks = tasks.filter((task) => !task.isHeadline && task.completed).length;
   const totalTasks = tasks.filter((task) => !task.isHeadline).length;
+  const openTasks = totalTasks - completedTasks;
 
   return (
     <>
@@ -64,7 +65,7 @@ export function TaskListSection({
         <>
           {totalTasks > 0 && (
             <div className="text-sm text-gray-600 mb-4">
-              {completedTasks} of {totalTasks} tasks completed
+              {completedTasks} of {totalTasks} tasks completed · <span className="font-medium">{openTasks} open</span>
             </div>
           )}
           <TaskList
