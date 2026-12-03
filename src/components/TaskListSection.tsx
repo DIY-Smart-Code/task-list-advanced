@@ -83,7 +83,7 @@ export function TaskListSection({
       ) : (
         <>
           {!import.meta.env.VITE_DEV_MODE && (
-            <h2 className="text-center text-gray-600 text-sm font-medium mb-3">Examples</h2>
+            <h2 className="text-center text-gray-600 dark:text-gray-300 text-sm font-medium mb-3">Examples</h2>
           )}
           <TaskListSelector
             exampleLists={exampleLists}
@@ -95,7 +95,7 @@ export function TaskListSection({
               onError={onError}
             />
           ) : (
-            <p className="ai-config-text text-gray-600 text-center mt-4">
+            <p className="ai-config-text text-gray-600 dark:text-gray-300 text-center mt-4">
               Configure your Google API key in settings to use AI task generation
             </p>
           )}

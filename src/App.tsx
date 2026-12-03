@@ -267,7 +267,7 @@ export default function App() {
       <Footer />
       <button
         onClick={() => setShowHelpModal(true)}
-        className="fixed bottom-4 right-4 p-2 text-gray-400 hover:text-gray-600"
+        className="fixed bottom-4 right-4 p-2 text-gray-400 hover:text-gray-600 dark:hover:text-gray-300"
         title="Help"
       >
         <HelpCircle size={24} />
