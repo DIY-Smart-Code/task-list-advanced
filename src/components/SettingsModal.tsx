@@ -80,7 +80,7 @@ export function SettingsModal({ onClose, onSave, initialSettings, isAdmin, user,
                 <h4 className="text-sm font-medium text-gray-900 dark:text-gray-100">Account</h4>
                 {user ? (
                   <div className="flex items-center gap-2">
-                    <span className="text-sm text-gray-600">{user.email}</span>
+                    <span className="text-sm text-gray-600 dark:text-gray-300">{user.email}</span>
                     <button
                       onClick={handleSignOut}
                       className="flex items-center gap-1 px-3 py-1 text-sm text-red-600 hover:text-red-700"
