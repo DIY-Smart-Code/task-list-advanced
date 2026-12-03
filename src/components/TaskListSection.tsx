@@ -64,7 +64,7 @@ export function TaskListSection({
       {tasks.length > 0 ? (
         <>
           {totalTasks > 0 && (
-            <div className="text-sm text-gray-600 mb-4">
+            <div className="text-sm text-gray-600 dark:text-gray-300 mb-4">
               {completedTasks} of {totalTasks} tasks completed · <span className="font-medium">{openTasks} open</span>
             </div>
           )}
